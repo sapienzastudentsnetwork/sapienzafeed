@@ -119,6 +119,36 @@
     "message_id": 1700,
     "title": "07/10/2026 - Erasmus and Free Mover Examination Certificates – DiSCo Lazio"
   },
+  "2032bef7cf28ae88267bcddb09aca04d56d6c3b872b3f2d8e0eb5890222cfa56": {
+    "courses": [
+      {
+        "id": "33502",
+        "language": "en",
+        "name": "ACSAI",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33502/en/announcements.html#announcement-10860"
+      },
+      {
+        "id": "33508",
+        "language": "en",
+        "name": "Computer Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33508/en/announcements.html#announcement-10860"
+      },
+      {
+        "id": "33516",
+        "language": "en",
+        "name": "Cybersecurity",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33516/en/announcements.html#announcement-10860"
+      },
+      {
+        "id": "33519",
+        "language": "en",
+        "name": "Data Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33519/en/announcements.html#announcement-10860"
+      }
+    ],
+    "message_id": 1773,
+    "title": "30/11/2026 - Esami e lauree di marzo: aggiornamenti"
+  },
   "20c006887d5015ec496eccf7eaa51e9c87f49dfb67bcc1626263c37e474ef55b": {
     "courses": [
       {
@@ -130,6 +160,48 @@
     ],
     "message_id": 1768,
     "title": "24/11/2026 - Percorsi di Eccellenza (a.a. 2026-2027)"
+  },
+  "2869571f5aa0af7ec0d61ad8b2c2d25edb9bdb928fca1646a6a79425ba31efc6": {
+    "courses": [
+      {
+        "id": "33502",
+        "language": "it",
+        "name": "ACSAI",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33502/it/announcements.html#announcement-10860"
+      },
+      {
+        "id": "33508",
+        "language": "it",
+        "name": "Computer Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33508/it/announcements.html#announcement-10860"
+      },
+      {
+        "id": "33516",
+        "language": "it",
+        "name": "Cybersecurity",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33516/it/announcements.html#announcement-10860"
+      },
+      {
+        "id": "33519",
+        "language": "it",
+        "name": "Data Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33519/it/announcements.html#announcement-10860"
+      },
+      {
+        "id": "33503",
+        "language": "it",
+        "name": "Informatica",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33503/it/announcements.html#announcement-10860"
+      },
+      {
+        "id": "33504",
+        "language": "it",
+        "name": "Informatica - a distanza",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33504/it/announcements.html#announcement-10860"
+      }
+    ],
+    "message_id": 1775,
+    "title": "30/11/2026 - Esami e lauree di marzo: aggiornamenti"
   },
   "31ddc5e8eb018f5b70aff1a6031bfa4fb5c61b796689665f91317ab4d2e85233": {
     "courses": [
@@ -533,6 +605,30 @@
     "message_id": 1772,
     "title": "26/11/2026 - 24/11/2026 - Percorsi di Eccellenza (a.a. 2026-2027)"
   },
+  "811e67be344bf622a6dabf300061898716e92dfaa0af5f8c418257940b31ddd3": {
+    "courses": [
+      {
+        "id": "33502",
+        "language": "it",
+        "name": "ACSAI",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33502/it/announcements.html#announcement-10301"
+      },
+      {
+        "id": "33508",
+        "language": "it",
+        "name": "Computer Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33508/it/announcements.html#announcement-10301"
+      },
+      {
+        "id": "33503",
+        "language": "it",
+        "name": "Informatica",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33503/it/announcements.html#announcement-10301"
+      }
+    ],
+    "message_id": 1776,
+    "title": "19/11/2026 - 18 dicembre – 56° ITMeeting – Sapienza Università di Roma"
+  },
   "8d9722ac36c2ec72cca0b0391e525f9374c928020e8a36b1af8bf3181191292d": {
     "courses": [
       {
@@ -574,6 +670,24 @@
     ],
     "message_id": 1716,
     "title": "12/10/2026 - 4th Graduation Session 2026"
+  },
+  "9f04ae47b0015d1a86af4619e8add88ed1eb3f89fccac566b5412bddc587e24f": {
+    "courses": [
+      {
+        "id": "33502",
+        "language": "en",
+        "name": "ACSAI",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33502/en/announcements.html#announcement-10301"
+      },
+      {
+        "id": "33508",
+        "language": "en",
+        "name": "Computer Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33508/en/announcements.html#announcement-10301"
+      }
+    ],
+    "message_id": 1774,
+    "title": "19/11/2026 - 18 December – 56th ITMeeting – Sapienza University of Rome"
   },
   "a14f20e903828f7def8cd81824c6efa74d2a4c45c9d3dbffa723cce52c4b8c13": {
     "courses": [

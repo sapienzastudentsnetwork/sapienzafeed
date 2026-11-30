@@ -4,8 +4,8 @@
       "name": "ACSAI",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-11-24T18:08:55+00:00",
-          "telegram_message_id": 1764
+          "sent_at": "2026-11-30T22:11:50+00:00",
+          "telegram_message_id": 1776
         }
       }
     },
@@ -13,8 +13,8 @@
       "name": "Informatica",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-11-25T11:38:08+00:00",
-          "telegram_message_id": 1769
+          "sent_at": "2026-11-30T22:11:50+00:00",
+          "telegram_message_id": 1776
         }
       }
     },
@@ -22,8 +22,8 @@
       "name": "Informatica - a distanza",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-11-25T11:38:09+00:00",
-          "telegram_message_id": 1770
+          "sent_at": "2026-11-30T22:11:49+00:00",
+          "telegram_message_id": 1775
         }
       }
     },
@@ -31,8 +31,8 @@
       "name": "Computer Science",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-11-24T18:08:56+00:00",
-          "telegram_message_id": 1766
+          "sent_at": "2026-11-30T22:11:50+00:00",
+          "telegram_message_id": 1776
         }
       }
     },
@@ -40,8 +40,8 @@
       "name": "Cybersecurity",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-11-24T18:09:01+00:00",
-          "telegram_message_id": 1768
+          "sent_at": "2026-11-30T22:11:49+00:00",
+          "telegram_message_id": 1775
         }
       }
     },
@@ -49,8 +49,8 @@
       "name": "Data Science",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-11-26T21:51:22+00:00",
-          "telegram_message_id": 1772
+          "sent_at": "2026-11-30T22:11:49+00:00",
+          "telegram_message_id": 1775
         }
       }
     }
