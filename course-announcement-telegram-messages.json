@@ -191,6 +191,18 @@
     "message_id": 1768,
     "title": "24/11/2026 - Percorsi di Eccellenza (a.a. 2026-2027)"
   },
+  "20f312bac5bca788913db9711f900ce2b1ac7811fd6484076f5e5a838ff339b8": {
+    "courses": [
+      {
+        "id": "33503",
+        "language": "it",
+        "name": "Informatica",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33503/it/announcements.html#announcement-10742"
+      }
+    ],
+    "message_id": 1781,
+    "title": "25/11/2026 - Corrispondenze tra insegnamenti, esami e docenti"
+  },
   "2869571f5aa0af7ec0d61ad8b2c2d25edb9bdb928fca1646a6a79425ba31efc6": {
     "courses": [
       {
@@ -406,6 +418,18 @@
     ],
     "message_id": 1704,
     "title": "08/10/2026 - lezione di Foundations of Computer Science: 27 ottobre"
+  },
+  "4210c5b9727225e7d88d1d57ce42cfb7f140753439e72d72138a6c673689772e": {
+    "courses": [
+      {
+        "id": "33516",
+        "language": "en",
+        "name": "Cybersecurity",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33516/en/announcements.html#announcement-10896"
+      }
+    ],
+    "message_id": 1783,
+    "title": "04/12/2026 - 2026-2027 LM-66 Cybersecurity - Exam schedule"
   },
   "47ab304e6e697aab8ce60053e9f5eb0ac09fd476dab323c5928c4197a714d010": {
     "courses": [
@@ -635,6 +659,18 @@
     "message_id": 1772,
     "title": "26/11/2026 - 24/11/2026 - Percorsi di Eccellenza (a.a. 2026-2027)"
   },
+  "7d73e486329a5813256a958f783c348aa544e9ad324b0d5771e002ea96093937": {
+    "courses": [
+      {
+        "id": "33516",
+        "language": "it",
+        "name": "Cybersecurity",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33516/it/announcements.html#announcement-10896"
+      }
+    ],
+    "message_id": 1784,
+    "title": "04/12/2026 - 2026-2027 LM-66 Cybersecurity - Exam schedule"
+  },
   "811e67be344bf622a6dabf300061898716e92dfaa0af5f8c418257940b31ddd3": {
     "courses": [
       {
@@ -856,6 +892,18 @@
     ],
     "message_id": 1712,
     "title": "02/10/2026 - Piani di studio"
+  },
+  "e44aeff38ab5abe4b234e43edaf336574c74c5764a8297a24d6f5ed171cdfa03": {
+    "courses": [
+      {
+        "id": "33504",
+        "language": "it",
+        "name": "Informatica - a distanza",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33504/it/announcements.html#announcement-10743"
+      }
+    ],
+    "message_id": 1782,
+    "title": "25/11/2026 - Corrispondenze per esami - insegnamenti e docenti"
   },
   "ec01e111780941f636c76640cdd2c051ab9c8b4e269487e95c4776cccf53266b": {
     "courses": [

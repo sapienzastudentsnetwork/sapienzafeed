@@ -13,8 +13,8 @@
       "name": "Informatica",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-11-30T22:11:50+00:00",
-          "telegram_message_id": 1776
+          "sent_at": "2026-12-04T07:16:17+00:00",
+          "telegram_message_id": 1781
         }
       }
     },
@@ -22,8 +22,8 @@
       "name": "Informatica - a distanza",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-11-30T22:11:49+00:00",
-          "telegram_message_id": 1775
+          "sent_at": "2026-12-04T07:16:18+00:00",
+          "telegram_message_id": 1782
         }
       }
     },
@@ -40,8 +40,8 @@
       "name": "Cybersecurity",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-12-03T10:40:12+00:00",
-          "telegram_message_id": 1778
+          "sent_at": "2026-12-04T07:16:19+00:00",
+          "telegram_message_id": 1784
         }
       }
     },
