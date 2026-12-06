@@ -4,8 +4,8 @@
       "name": "ACSAI",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-12-03T10:40:12+00:00",
-          "telegram_message_id": 1778
+          "sent_at": "2026-12-06T10:59:44+00:00",
+          "telegram_message_id": 1787
         }
       }
     },
@@ -13,8 +13,8 @@
       "name": "Informatica",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-12-04T07:16:17+00:00",
-          "telegram_message_id": 1781
+          "sent_at": "2026-12-06T10:59:44+00:00",
+          "telegram_message_id": 1787
         }
       }
     },
@@ -22,8 +22,8 @@
       "name": "Informatica - a distanza",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-12-04T07:16:18+00:00",
-          "telegram_message_id": 1782
+          "sent_at": "2026-12-06T10:59:44+00:00",
+          "telegram_message_id": 1787
         }
       }
     },

@@ -659,6 +659,18 @@
     "message_id": 1772,
     "title": "26/11/2026 - 24/11/2026 - Percorsi di Eccellenza (a.a. 2026-2027)"
   },
+  "7a1048be37272fdaaf3cd3f100330b078261b72b0e2c0b72907ce39bdc72a0bb": {
+    "courses": [
+      {
+        "id": "33502",
+        "language": "en",
+        "name": "ACSAI",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33502/en/announcements.html#announcement-10902"
+      }
+    ],
+    "message_id": 1786,
+    "title": "06/12/2026 - 5th Exam Session – A.Y.2026/2027 – Bachelor's Degree StudentS"
+  },
   "7d73e486329a5813256a958f783c348aa544e9ad324b0d5771e002ea96093937": {
     "courses": [
       {
@@ -766,6 +778,30 @@
     ],
     "message_id": 1699,
     "title": "06/10/2026 - Ritardo inizio lezione in data odierna prof. Wollan Paul ALGORITMI 2"
+  },
+  "bdb256cfffb2306ceeb030ac1b64c7512d5042ccf4223cdb54d10ad34b06bfd2": {
+    "courses": [
+      {
+        "id": "33502",
+        "language": "it",
+        "name": "ACSAI",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33502/it/announcements.html#announcement-10902"
+      },
+      {
+        "id": "33503",
+        "language": "it",
+        "name": "Informatica",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33503/it/announcements.html#announcement-10902"
+      },
+      {
+        "id": "33504",
+        "language": "it",
+        "name": "Informatica - a distanza",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33504/it/announcements.html#announcement-10902"
+      }
+    ],
+    "message_id": 1787,
+    "title": "06/12/2026 - V sessione a.a.26/27 L-31 Studentesse/i"
   },
   "be827db4bdc1e0903be55370f6e0068015604220d88ced8a2bbf4b01e806fb8b": {
     "courses": [
