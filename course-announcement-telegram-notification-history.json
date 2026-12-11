@@ -31,8 +31,8 @@
       "name": "Computer Science",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-12-03T10:40:12+00:00",
-          "telegram_message_id": 1778
+          "sent_at": "2026-12-11T17:50:00+00:00",
+          "telegram_message_id": 1790
         }
       }
     },
@@ -40,8 +40,8 @@
       "name": "Cybersecurity",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-12-04T07:16:19+00:00",
-          "telegram_message_id": 1784
+          "sent_at": "2026-12-11T17:50:00+00:00",
+          "telegram_message_id": 1790
         }
       }
     },
@@ -49,8 +49,8 @@
       "name": "Data Science",
       "notifications": {
         "announcements": {
-          "sent_at": "2026-12-03T10:40:12+00:00",
-          "telegram_message_id": 1778
+          "sent_at": "2026-12-11T17:50:00+00:00",
+          "telegram_message_id": 1790
         }
       }
     }

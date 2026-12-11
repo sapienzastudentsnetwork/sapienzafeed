@@ -791,6 +791,30 @@
     "message_id": 1699,
     "title": "06/10/2026 - Ritardo inizio lezione in data odierna prof. Wollan Paul ALGORITMI 2"
   },
+  "a1a9acfccd7146006dea5c06f28e4824577b6e8fb15ed32e0d53526b70db0b68": {
+    "courses": [
+      {
+        "id": "33508",
+        "language": "it",
+        "name": "Computer Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33508/it/announcements.html#announcement-11027"
+      },
+      {
+        "id": "33516",
+        "language": "it",
+        "name": "Cybersecurity",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33516/it/announcements.html#announcement-11027"
+      },
+      {
+        "id": "33519",
+        "language": "it",
+        "name": "Data Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33519/it/announcements.html#announcement-11027"
+      }
+    ],
+    "message_id": 1790,
+    "title": "11/12/2026 - AGGIORNAMENTI PER LA SESSIONE DI LAUREA MAGISTRALE DI GENNAIO 2027"
+  },
   "bdb256cfffb2306ceeb030ac1b64c7512d5042ccf4223cdb54d10ad34b06bfd2": {
     "courses": [
       {
@@ -988,6 +1012,30 @@
     ],
     "message_id": 1714,
     "title": "11/10/2026 - L-31 and LM-18 – 4th Graduation Session"
+  },
+  "f6bc06528998bc98011d9064593563a01b9d4bdd3a2465c92ce94a6ed743b2f5": {
+    "courses": [
+      {
+        "id": "33508",
+        "language": "en",
+        "name": "Computer Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33508/en/announcements.html#announcement-11027"
+      },
+      {
+        "id": "33516",
+        "language": "en",
+        "name": "Cybersecurity",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33516/en/announcements.html#announcement-11027"
+      },
+      {
+        "id": "33519",
+        "language": "en",
+        "name": "Data Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33519/en/announcements.html#announcement-11027"
+      }
+    ],
+    "message_id": 1789,
+    "title": "11/12/2026 - UPDATES ON THE JANUARY 2027 MASTER'S DEGREE GRADUATION SESSION"
   },
   "fa807e31c2d22db740ae634570127be8726835d6550be1890fced42b79103926": {
     "courses": [
