@@ -180,6 +180,15 @@
         }
       }
     },
+    "a694c7295093c4c327056a69b52ca84415bfb8978639a3a32a24ba40": {
+      "name": "Casalicchio Emiliano",
+      "notifications": {
+        "news": {
+          "sent_at": "2026-12-17T00:37:24+00:00",
+          "telegram_message_id": 1791
+        }
+      }
+    },
     "b88986f842b5c00afe548279b3eec4a640918f8270a87b49c5d0e056": {
       "name": "Mei Alessandro",
       "notifications": {
