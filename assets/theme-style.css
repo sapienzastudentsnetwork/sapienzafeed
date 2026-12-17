@@ -637,17 +637,35 @@ html.dyslexic, html.dyslexic * {
     @page { margin: 1.5cm; }
     
     body {
+        max-width: none !important;
+        width: auto !important;
         padding: 0 !important; 
         margin: 0 !important;
         background: white !important;
     }
 
-    /* Hide menus, buttons, ToC, and sidebar */
-    .top-navbar, .controls-bar, .toc, #back-to-top { 
+    /* Hide menus, buttons, ToC, theme panel, and sidebar */
+    .top-navbar, .controls-bar, .toc, #back-to-top, #themePanel, .panel, .backdrop { 
         display: none !important; 
     }
     
     html, .content-wrapper { background: white !important; }
+
+    .table-responsive, .details-body {
+        width: auto !important;
+        max-width: 100% !important;
+        overflow-x: visible !important;
+    }
+
+    .table-responsive table {
+        min-width: 0 !important;
+        width: 100% !important;
+    }
+
+    summary[class*="level-"] {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
     
     *, h1, h2, h3, h4, h5, h6, 
     summary.level-h2, summary.level-h3, summary.level-h4, summary.level-h5, summary.level-h6, summary.level-default,
