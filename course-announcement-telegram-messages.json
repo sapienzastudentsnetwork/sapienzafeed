@@ -245,6 +245,18 @@
     "message_id": 1775,
     "title": "30/11/2026 - Esami e lauree di marzo: aggiornamenti"
   },
+  "2fe4f55ee6521527458025a9462224306426bfe4b5cca212aa3d93c045c5cbbc": {
+    "courses": [
+      {
+        "id": "33519",
+        "language": "it",
+        "name": "Data Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33519/it/announcements.html#announcement-11095"
+      }
+    ],
+    "message_id": 1795,
+    "title": "23/12/2026 - A.A.26-27 Calendario Appelli Esami"
+  },
   "31ddc5e8eb018f5b70aff1a6031bfa4fb5c61b796689665f91317ab4d2e85233": {
     "courses": [
       {
@@ -544,6 +556,18 @@
     ],
     "message_id": 1746,
     "title": "25/10/2026 - On Monday 26th of October, Network Infrastructures"
+  },
+  "60356ef9870978bcae60c381b1480c53ac951c061ef1532bf8049115a06a7658": {
+    "courses": [
+      {
+        "id": "33519",
+        "language": "en",
+        "name": "Data Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33519/en/announcements.html#announcement-11095"
+      }
+    ],
+    "message_id": 1794,
+    "title": "23/12/2026 - Academic Year 2026/2027 – Exam Schedule"
   },
   "6840da839c9ac99816ee9abf7dd2af1eb1766bc50ff73b911b2cbf0e908360e1": {
     "courses": [
