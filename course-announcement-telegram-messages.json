@@ -203,6 +203,30 @@
     "message_id": 1781,
     "title": "25/11/2026 - Corrispondenze tra insegnamenti, esami e docenti"
   },
+  "212bc777c5430a59cc5a761f7dc3481519b65f6ef16a595c725897f4041d7501": {
+    "courses": [
+      {
+        "id": "33508",
+        "language": "it",
+        "name": "Computer Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33508/it/announcements.html#announcement-11100"
+      },
+      {
+        "id": "33516",
+        "language": "it",
+        "name": "Cybersecurity",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33516/it/announcements.html#announcement-11100"
+      },
+      {
+        "id": "33519",
+        "language": "it",
+        "name": "Data Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33519/it/announcements.html#announcement-11100"
+      }
+    ],
+    "message_id": 1797,
+    "title": "29/12/2026 - BANDO DI SELEZIONE PER CONFERIMENTO N. 1 BORSA DI STUDIO PER TESI DI LAUREA MAGISTRALE PER LAUREATE/I DELLA FACOLTA' I3S"
+  },
   "2869571f5aa0af7ec0d61ad8b2c2d25edb9bdb928fca1646a6a79425ba31efc6": {
     "courses": [
       {
@@ -244,6 +268,30 @@
     ],
     "message_id": 1775,
     "title": "30/11/2026 - Esami e lauree di marzo: aggiornamenti"
+  },
+  "2f1f038d851d2a0a3e131616b81944ae3eec68737954b29ce014beab6be5dfb0": {
+    "courses": [
+      {
+        "id": "33508",
+        "language": "en",
+        "name": "Computer Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33508/en/announcements.html#announcement-11100"
+      },
+      {
+        "id": "33516",
+        "language": "en",
+        "name": "Cybersecurity",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33516/en/announcements.html#announcement-11100"
+      },
+      {
+        "id": "33519",
+        "language": "en",
+        "name": "Data Science",
+        "url": "https://sapienzastudents.net/sapienzafeed/corsidilaurea/33519/en/announcements.html#announcement-11100"
+      }
+    ],
+    "message_id": 1796,
+    "title": "29/12/2026 - CALL FOR APPLICATIONS FOR THE AWARD OF ONE SCHOLARSHIP FOR A MASTER’S DEGREE THESIS FOR GRADUATES OF THE I3S FACULTY"
   },
   "2fe4f55ee6521527458025a9462224306426bfe4b5cca212aa3d93c045c5cbbc": {
     "courses": [
